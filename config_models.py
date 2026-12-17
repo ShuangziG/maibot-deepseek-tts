@@ -14,7 +14,7 @@ class PluginSectionConfig(PluginConfigBase):
         json_schema_extra={"label": "启用插件"},
     )
     config_version: str = Field(
-        default="0.1.0",
+        default="1.0.0",
         description="配置文件版本。",
         json_schema_extra={"label": "配置版本", "hidden": True},
     )
