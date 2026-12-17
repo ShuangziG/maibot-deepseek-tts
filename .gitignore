@@ -1,0 +1,8 @@
+# 本机密钥与用户配置，绝不提交
+config.toml
+config_back/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/

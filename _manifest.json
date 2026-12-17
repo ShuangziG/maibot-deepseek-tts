@@ -1,0 +1,41 @@
+{
+  "manifest_version": 2,
+  "id": "maibot-deepseek-tts",
+  "name": "DeepSeek TTS",
+  "version": "1.0.0",
+  "description": "基于DeepSeek官方API的TTS插件，支持男女两种音色，按字符计费。",
+  "author": {
+    "name": "Evil双子",
+    "url": "https://github.com/ShuangziG"
+  },
+  "license": "MIT",
+  "host_application": {
+    "min_version": "1.4.0",
+    "max_version": "1.99.99"
+  },
+  "sdk": {
+    "min_version": "2.7.1",
+    "max_version": "2.99.99"
+  },
+  "dependencies": [],
+  "capabilities": [
+    "send.custom",
+    "send.text"
+  ],
+  "i18n": {
+    "default_locale": "zh-CN",
+    "supported_locales": [
+      "zh-CN"
+    ]
+  },
+  "urls": {
+    "repository": "https://github.com/ShuangziG/maibot-deepseek-tts"
+  },
+  "display": {
+    "icon": {
+      "type": "local",
+      "value": "icon.svg",
+      "fallback": "mic"
+    }
+  }
+}

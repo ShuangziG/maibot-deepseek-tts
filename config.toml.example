@@ -1,0 +1,13 @@
+# DeepSeek TTS 配置模板。复制为 config.toml 后再填写 API Key；不要把真实 Key 提交到仓库。
+
+[plugin]
+enabled = true
+config_version = "0.1.0"
+
+[deepseek]
+# 只粘贴 Key 本身，不要带 Bearer 前缀或引号内的多余空格。
+api_key = ""
+# stella = 女声；tide = 男声
+voice_id = "stella"
+# 单次请求超时，单位秒，允许范围 5–300。
+timeout_seconds = 60
