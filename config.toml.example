@@ -2,7 +2,7 @@
 
 [plugin]
 enabled = true
-config_version = "1.0.0"
+config_version = "1.0.1"
 
 [deepseek]
 # 只粘贴 Key 本身，不要带 Bearer 前缀或引号内的多余空格。
